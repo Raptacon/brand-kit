@@ -31,6 +31,11 @@ brand-kit/
                              (raptor-mark-dark, lockup-horizontal-dark, lockup-square-dark)
     *-auto.svg              same three logos, black or white depending on the
                              viewer's light/dark setting (prefers-color-scheme)
+    gear-badge.png          "Eaglecrest / RAPTACON 3200 / Robotics Team" gear badge,
+                             1500x1503, green background (see Gear logos)
+    gear-badge-512.png      the same, 511x512, for icons
+    raptor-gear.png         raptor inside an orange gear, 512x512, transparent
+                             background (see Gear logos)
   fonts/
     raptacon.sfd            custom "Raptacon" display font — editable source
     raptacon.ttf            custom "Raptacon" display font — installable
@@ -77,6 +82,20 @@ on the theme attribute:
 [data-theme="dark"] .logo-light { display: none; }
 [data-theme="dark"] .logo-dark { display: inline; }
 ```
+
+## Gear logos
+
+Two raster logos, outside the vector set above:
+
+- **Gear badge** (`gear-badge.png`, `gear-badge-512.png`): a black gear on a green
+  field, with "EAGLECREST", "RAPTACON 3200" and "ROBOTICS TEAM". It's the app icon of
+  the team's driver tools in Robot-2026 (`images/raptacongear.png`, added by Nathan
+  Beasley in March 2026). Its green is brighter than Raptacon Green.
+- **Raptor gear** (`raptor-gear.png`): the green raptor on dark navy inside an
+  orange-brown gear. Who drew it and any larger original are unknown; ask before
+  using it outside the team.
+
+Neither has a vector version yet.
 
 ## Using the assets
 
